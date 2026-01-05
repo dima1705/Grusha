@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1055888405741",
+    "firebase_url": "https://r-bgrushapro-xqprbj-default-rtdb.firebaseio.com",
+    "project_id": "r-bgrushapro-xqprbj",
+    "storage_bucket": "r-bgrushapro-xqprbj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055888405741:android:bbbd7e77f386d8bea048e4",
+        "android_client_info": {
+          "package_name": "grusha.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY974oEfpgd1NlgLFncz6L8Tk62AEeQbQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
